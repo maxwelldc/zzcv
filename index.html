@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aurélie Sun - Ph.D. in Organic Chemistry">
+  <title>Aurélie Sun | Organic Chemistry CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top">Aurélie Sun</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Organic Chemistry Researcher</p>
+        <h1>Aurélie Sun</h1>
+        <p class="subtitle">Ph.D. in Organic Chemistry</p>
+        <p class="hero-text">
+          Research focused on green organic synthesis methods, photochemistry,
+          asymmetric oxidative phenol dearomatization, high-valent iodine
+          chemistry, and natural product synthesis.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#research">View Research</a>
+          <button class="button" type="button" onclick="window.print()">Print / Save PDF</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Research interests">
+        <h2>Research Interests</h2>
+        <ul class="tag-list">
+          <li>Green Organic Synthesis</li>
+          <li>Photochemistry</li>
+          <li>Chiral λ⁵-Iodane Chemistry</li>
+          <li>Oxidative Dearomatization</li>
+          <li>Ortho-Quinol Chemistry</li>
+          <li>Natural Product Synthesis</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="about" class="section two-column">
+      <div>
+        <p class="section-kicker">About</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="content-card">
+        <p>
+          I am a Ph.D. researcher in Organic Chemistry. My research interests
+          include asymmetric oxidation, phenol dearomatization, and the
+          development of new synthetic methodologies.
+        </p>
+        <div class="timeline-item">
+          <span class="timeline-date">2023.03 - 2026.12</span>
+          <h3>Ph.D. in Organic Chemistry</h3>
+          <p>University of Bordeaux / Institute</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="section-heading">
+        <p class="section-kicker">Research</p>
+        <h2>Selected Projects</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="project-number">Project 01</span>
+          <h3>Asymmetric Dearomatization of Grandifloracin</h3>
+          <p>
+            Investigated newly synthesized chiral λ⁵-iodanes, including
+            bis(ester)-, bis(amido)-, and piperazinyl-type derivatives, in
+            asymmetric hydroxylative phenol dearomatization reactions.
+            (+)-Grandifloracin was synthesized with approximately 70% ee.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">Project 02</span>
+          <h3>Chiral Hypervalent Iodine Reagents for Bioactive Molecules</h3>
+          <p>
+            Developed chiral hypervalent iodine-mediated oxidative
+            dearomatization strategies for bioactive molecule synthesis, using
+            (+)-Streptochlorin A as a target. The synthetic route achieved
+            excellent stereocontrol and &gt;99% ee.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number">Project 03</span>
+          <h3>Photocatalytic Decarbonylation and Heterocycle Construction</h3>
+          <p>
+            Developed sustainable photoredox methods for C(sp³)-C(sp³) bond
+            construction and functionalized oxindole synthesis, generating
+            structurally diverse compound libraries under mild conditions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section two-column">
+      <div>
+        <p class="section-kicker">Capabilities</p>
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="content-card">
+        <ul class="skill-list">
+          <li>Multi-step organic synthesis</li>
+          <li>Water- and oxygen-free handling techniques</li>
+          <li>Independent design and preparation of chiral reagents</li>
+          <li>Asymmetric catalysis and photoredox system construction</li>
+          <li>Total synthesis of natural products</li>
+          <li>High-valent iodine chemistry</li>
+          <li>Reaction development and optimization</li>
+          <li>Chiral chromatography</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <p class="section-kicker">Contact</p>
+      <h2>Let's Connect</h2>
+      <p>
+        For research collaboration, academic opportunities, or further
+        information, please contact me by email.
+      </p>
+      <a class="email-link" href="mailto:zhaozhaosun2@gmail.com">zhaozhaosun2@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Aurélie Sun. Built for GitHub Pages.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
